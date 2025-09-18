@@ -1,0 +1,220 @@
+/* General Body */
+body {
+    background: #f8f9fa;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #c9faff, #fff1cf);
+}
+
+
+
+/* Navbar */
+.navbar .nav-link:hover {
+    color: #0d6efd;
+}
+
+
+.navbar-custom {
+    background-color: rgb(224, 222, 222);
+    border: 1px solid #a8a6a6;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+
+
+ .navbar-brand img {
+            height: 50px; /* Adjust as needed */
+            margin-right: 8px;
+        }
+
+   
+        
+
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #4283e6, #fff1cf);
+    position: relative;
+    border-radius: 10px;
+    padding: 60px 0;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+/* Push main section slightly down */
+/* This rule is the problem. It is removed to fix the layout. */
+/* You can use Bootstrap's spacing classes like 'my-4' directly in HTML */
+
+
+
+
+/* Card Styling */
+.card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-radius: 12px;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+
+
+
+
+
+
+/* Buttons inside cards */
+.view-details-btn,
+.contact-btn {
+    transition: all 0.2s;
+}
+
+.view-details-btn:hover {
+    background: #0d6efd;
+    color: #fff;
+}
+
+/* .contact-btn:hover {
+    background: #198754;
+    color: #fff;
+} */
+
+
+
+
+
+/* Top Search Input */
+#topSearch:focus {
+    width: 260px;
+    transition: width 0.4s ease-in-out;
+}
+
+
+
+
+
+
+
+
+
+/* Image Preview for Posts */
+#imagePreview img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+
+
+
+/* Fade-in Animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease-out;
+}
+
+
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+
+/* Footer Links */
+footer a:hover {
+    color: #0d6efd;
+}
+
+/* Important Notice container */
+.important-notice {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+/* Ticker for scrolling up */
+#noticeTicker {
+    position: absolute;
+    bottom: -100%;
+    width: 100%;
+}
+
+#noticeTicker p {
+    margin: 0 0 1rem 0;
+    padding: 10px 15px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.8);
+    color: #000;
+    font-weight: 500;
+    animation: scrollUp 15s linear infinite;
+}
+
+/* Scroll-up animation */
+@keyframes scrollUp {
+    0% { transform: translateY(100%); }
+    100% { transform: translateY(-100%); }
+}
+
+/* Different background color classes */
+.notice-red { background-color: rgba(255, 99, 71, 0.85); }
+.notice-green { background-color: rgba(75, 192, 192, 0.85); }
+.notice-yellow { background-color: rgba(255, 206, 86, 0.85); }
+.notice-blue { background-color: rgba(54, 162, 235, 0.85); }
+
+
+
+
+
+
+
+
+
+
+
+/* Update text color in the footer to white for better visibility */
+footer .text-muted {
+    color: #fff !important;
+}
+
+/* Ensure social icons and links stay visible and have a hover effect */
+.social-icons a {
+    color: #fff !important;
+    transition: transform 0.3s ease-in-out;
+}
+
+.social-icons a:hover {
+    transform: scale(1.1);
+    color: #007bff !important;
+}
+
+/* Add a hover effect for quick links */
+.list-unstyled a:hover,
+.list-unstyled button:hover {
+    color: #007bff !important;
+}
+
+
+
+
+
+
+
+
+
+

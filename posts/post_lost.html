@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Post Found Item — Lost & Found</title>
+  <link href="../css/styles.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Body background with reddish glossy effect */
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, rgba(241, 139, 139, 0.9), rgba(185, 155, 155, 0.7));
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    /* Glassy post box */
+    .post-box {
+      width: 100%;
+      max-width: 700px; /* slightly wider than login */
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    /* Heading */
+    .post-box h3 {
+      font-weight: 600;
+      color: #1a1a1a;
+      text-align: center;
+    }
+
+    /* Labels */
+    .post-box label {
+      color: #1f1e1e;
+      font-weight: 500;
+    }
+
+    /* Input fields */
+    .post-box .form-control {
+      border-radius: 12px;
+      border: none;
+      padding: 12px;
+      background: rgba(233, 229, 229, 0.4);
+      color: #131212;
+    }
+    .post-box .form-control:focus {
+      box-shadow: 0 0 8px rgba(255, 77, 77, 0.8);
+      outline: none;
+    }
+
+    /* Button */
+    .post-box .btn-success {
+      border-radius: 12px;
+      padding: 12px;
+      background: linear-gradient(135deg, #28a745, #1e7e34);
+      border: none;
+      font-weight: bold;
+      transition: transform 0.2s ease-in-out;
+    }
+    .post-box .btn-success:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #34d058, #22863a);
+    }
+
+    /* Fade In animation */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="post-box">
+    <h3 class="mb-4">Post a Lost Item</h3>
+    <form id="postLostForm">
+      <div class="mb-3">
+        <label>Title</label>
+        <input type="text" class="form-control" name="title" required>
+      </div>
+      <div class="mb-3">
+        <label>Description</label>
+        <textarea class="form-control" name="desc" rows="4" required></textarea>
+      </div>
+      <div class="mb-3">
+        <label>Category</label>
+        <input type="text" class="form-control" name="category" required>
+      </div>
+      <div class="mb-3">
+        <label>Image URL</label>
+        <input type="text" class="form-control" name="img" required>
+      </div>
+      <div class="mb-3">
+        <label>Contact Info</label>
+        <input type="text" class="form-control" name="contact" required>
+      </div>
+      <button type="submit" class="btn btn-success w-100">Post Found Item</button>
+    </form>
+  </div>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>
